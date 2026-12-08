@@ -405,7 +405,7 @@ const colors = [
   { hex: "#CD0000", name: "Dark Red" },
   { hex: "#FF4500", name: "Orange Red" },
   { hex: "#D2691E", name: "Chocolate" },
-  { hex: "#FFA500", name: "Orange" },
+  { hex: "#FF6600", name: "Orange" },
   { hex: "#FFD700", name: "Gold" },
   { hex: "#FFFF00", name: "Yellow" },
   { hex: "#FF3366", name: "Rose Red" },
