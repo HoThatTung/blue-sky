@@ -428,7 +428,7 @@ const colors = [
   { hex: "#FFFFFF", name: "White" },
   { hex: "#A0522D", name: "Sienna" },
   { hex: "#8B5F65", name: "Dusty Rose" },
-  { hex: "#CCC1DA", name: "Lilac" },
+  { hex: "#A79EC9", name: "Lilac" },
   { hex: "#FFB6C1", name: "Light Pink" }
 
 ];
